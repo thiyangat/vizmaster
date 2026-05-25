@@ -1,0 +1,51 @@
+baseurl: "https://vizmaster2.netlify.app/"  # please update this to your actual URL
+languageCode: "en-us"
+title: ""
+theme: "hugo-xmin"
+googleAnalytics: ""
+disqusShortname: ""
+ignoreFiles: ["\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
+footnotereturnlinkcontents: "↩"
+
+permalinks:
+  note: "/note/:slug/"
+  post: "/post/:year/:month/:day/:slug/"
+
+menu:
+  main:
+    - name: Pre-Workshop Activities
+      url: "about/"
+      weight: 1
+    - name: Packages and Workshop Roadmap
+      url: "note/"
+      weight: 2
+    - name: Workshop Notes and Slides
+      url: "post/"
+      weight: 3
+    - name: Contact
+      url: "contact"
+      weight: 4
+
+
+params:
+  description: "A website built through Hugo and blogdown."
+  footer: "&copy; [Thiyanga S. Talagala](https://thiyanga.netlify.app/) 2024 -- {Year} | [Github](https://github.com/thiyangt) | [Twitter](https://twitter.com/thiyangt)"
+
+markup:
+  highlight:
+    codeFences: false
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+          - - \[
+            - \]
+          - - $$
+            - $$
+          inline:
+          - - \(
+            - \)
